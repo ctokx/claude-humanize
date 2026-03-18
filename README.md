@@ -14,13 +14,14 @@ You could fix this by hand. But editing AI prose into human prose takes longer t
 
 ## Install
 
-Clone and add to Claude Code as a skill.
+You need [Claude Code](https://claude.ai/code) installed. Then:
 
-```
-git clone https://github.com/your-username/humanize.git
+```bash
+git clone https://github.com/ctokx/claude-humanize.git
+cp claude-humanize/.claude/commands/humanize.md ~/.claude/commands/humanize.md
 ```
 
-The `/humanize` command is available immediately.
+That's it. `/humanize` is now available in any folder you open Claude Code in.
 
 ## Use it
 
