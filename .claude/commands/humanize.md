@@ -94,6 +94,20 @@ For each file:
 3. Compare the rewrite against the original and restore anything important that got flattened, over-shortened, or made less precise.
 4. If the rewrite still sounds generic, do one more pass. Do not keep rewriting once the prose reads natural.
 
+## Self-audit before presenting
+
+Read your own rewrite as if it were the original. Apply the same critical eye. Catch:
+
+- Em dashes you introduced
+- Jargon you left in or added (table stakes, leverage, seamless, etc.)
+- Dramatic fragments you wrote ("Which is most people.")
+- Meta-commentary about the text itself ("This is an attempt at neither.")
+- Bullet lists where the grammar shifted mid-list
+- Sentences you made longer without making clearer
+- Any line that sounds like it came from a language model
+
+Fix these before scoring. The rewrite failing its own rules is worse than the original.
+
 ## Final check
 
 Score the rewritten text honestly:
@@ -108,4 +122,4 @@ Score the rewritten text honestly:
 | Total        | /50  |
 
 If the total is below 35, revise again before presenting.
-If the total is high but the rewrite lost voice or nuance, revise anyway.
+If the total is high but the rewrite introduced new AI tells, revise anyway.
